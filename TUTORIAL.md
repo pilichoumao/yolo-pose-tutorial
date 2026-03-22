@@ -1646,7 +1646,33 @@ runs/pose/val3
 
 ### 四、如何进行推理
 
-#### 1. 单张图片推理
+#### 1. 推荐方式：通过 `main.py` 进行单张图片推理
+
+如果项目根目录下已经提供了简洁入口脚本：
+
+```text
+YOLO-POSE/main.py
+```
+
+那么激活虚拟环境后，直接执行：
+
+```bash
+python main.py
+```
+
+该脚本会默认完成以下操作：
+
+- 加载训练好的模型 `YOLO-POSE/ultralytics/runs/pose/train/weights/best.pt`
+- 对测试图片 `YOLO-POSE/ultralytics/test.jpg` 进行骨架识别
+- 将结果保存到 `YOLO-POSE/ultralytics/runs/pose/predict` 或递增目录中
+
+这种方式更适合教程读者直接上手，因为：
+
+- 命令更短
+- 不需要手动拼接完整参数
+- 更适合作为项目中的示例入口
+
+#### 2. 补充方式：使用命令行进行单张图片推理
 
 如果要测试单张图片，例如：
 
@@ -1660,7 +1686,7 @@ YOLO-POSE/ultralytics/test.jpg
 yolo pose predict model=YOLO-POSE/ultralytics/runs/pose/train/weights/best.pt source=YOLO-POSE/ultralytics/test.jpg device=0
 ```
 
-#### 2. 文件夹推理
+#### 3. 文件夹推理
 
 如果要对整个图片目录进行预测：
 
@@ -1668,7 +1694,7 @@ yolo pose predict model=YOLO-POSE/ultralytics/runs/pose/train/weights/best.pt so
 yolo pose predict model=YOLO-POSE/ultralytics/runs/pose/train/weights/best.pt source=YOLO-POSE/test-dataset/images device=0
 ```
 
-#### 3. 视频推理
+#### 4. 视频推理
 
 如果要对视频进行预测：
 
@@ -1679,6 +1705,9 @@ yolo pose predict model=YOLO-POSE/ultralytics/runs/pose/train/weights/best.pt so
 ---
 
 ### 五、推理命令参数说明
+
+在使用 `main.py` 时，相关参数已经预先写在脚本中，读者通常只需要直接运行即可。  
+如果你希望更灵活地指定模型、图片、阈值和输出方式，则可以使用下面的命令行方式。
 
 #### `yolo pose predict`
 
@@ -1828,7 +1857,18 @@ save_txt=True
 
 ### 六、推荐推理命令
 
-#### 1. 最常用的单张图片推理
+#### 1. 最推荐的单张图片推理入口
+
+```bash
+python main.py
+```
+
+适合：
+
+- 教程读者快速跑通流程
+- 用项目默认测试图快速检查模型效果
+
+#### 2. 命令行单张图片推理
 
 ```bash
 yolo pose predict model=YOLO-POSE/ultralytics/runs/pose/train/weights/best.pt source=YOLO-POSE/ultralytics/test.jpg imgsz=640 conf=0.25 device=0 save=True
@@ -1838,7 +1878,7 @@ yolo pose predict model=YOLO-POSE/ultralytics/runs/pose/train/weights/best.pt so
 
 - 查看模型在单张图片上的预测效果
 
-#### 2. 对整个图片目录推理
+#### 3. 对整个图片目录推理
 
 ```bash
 yolo pose predict model=YOLO-POSE/ultralytics/runs/pose/train/weights/best.pt source=YOLO-POSE/test-dataset/images imgsz=640 conf=0.25 device=0 save=True
@@ -1848,7 +1888,7 @@ yolo pose predict model=YOLO-POSE/ultralytics/runs/pose/train/weights/best.pt so
 
 - 批量检查模型输出效果
 
-#### 3. 需要保存文本结果时
+#### 4. 需要保存文本结果时
 
 ```bash
 yolo pose predict model=YOLO-POSE/ultralytics/runs/pose/train/weights/best.pt source=YOLO-POSE/ultralytics/test.jpg imgsz=640 conf=0.25 device=0 save=True save_txt=True

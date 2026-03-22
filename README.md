@@ -9,6 +9,18 @@
 
 本项目更强调“流程跑通”和“过程留痕”，因此保留了部分训练、转换和验证产生的结果，便于读者参考和复现。
 
+项目同时提供了一个简洁的单图推理入口：
+
+- [main.py](/e:/yolo-pose/main.py)
+
+激活 `yolopose` 虚拟环境后可直接运行：
+
+```bash
+python main.py
+```
+
+该脚本会加载训练得到的 `best.pt`，并对 `ultralytics/test.jpg` 进行骨架识别，结果保存到 `ultralytics/runs/pose/` 下。
+
 ## 重点说明
 
 项目的核心教程文档在：
@@ -43,6 +55,9 @@
 
 - [convert_cvat_coco_to_yolo_pose.py](/e:/yolo-pose/convert_cvat_coco_to_yolo_pose.py)
   数据转换脚本，用于将 CVAT 导出的 COCO Keypoints 标注转换为 YOLO Pose 可训练的数据格式。
+
+- [main.py](/e:/yolo-pose/main.py)
+  简洁的单图推理入口脚本，用于加载训练好的模型并对一张图片进行骨架识别。
 
 - [raw](/e:/yolo-pose/raw)
   与标注配置相关的原始内容文件，可作为数据标注或配置过程中的参考材料。
