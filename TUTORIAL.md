@@ -660,6 +660,7 @@ https://cocodataset.org/#keypoints-2018
 - 本教程中的路径均以 `YOLO-POSE/` 目录为基准编写
 - 使用时请根据你自己的项目目录结构修改实际路径
 - 以下示例中的 `YOLO-POSE/` 表示项目根目录
+- `test-dataset` 和 `test-dataset-yolo` 为示例数据，仅用于帮助读者跑通流程，数据量较小，不代表正式训练时推荐的数据规模
 
 ---
 
@@ -730,6 +731,12 @@ class x_center y_center width height x1 y1 v1 x2 y2 v2 ... x17 y17 v17
 
 ```text
 YOLO-POSE/convert_cvat_coco_to_yolo_pose.py
+```
+
+如果你希望在 CVAT 中直接复用本项目的人体骨架配置，也可以参考：
+
+```text
+YOLO-POSE/cvat-label-raw.json
 ```
 
 在项目根目录打开 PowerShell，执行：
@@ -1915,6 +1922,12 @@ runs/pose/predict3
 
 - 绘制了人体框和关键点的图片
 - 可选的预测文本文件
+
+如何查看输出图：
+
+- 打开 `YOLO-POSE/ultralytics/runs/pose/predict*` 目录
+- 查看其中生成的预测图片
+- 如果多次运行，最新结果通常在编号最大的 `predict` 目录中
 
 ---
 

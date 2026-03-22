@@ -7,7 +7,7 @@ def main():
 
     from ultralytics import YOLO
 
-    model_path = root / "ultralytics" / "runs" / "pose" / "train" / "weights" / "best.pt"
+    model_path = root / "ultralytics" / "yolov8n-pose.pt"
     image_path = root / "ultralytics" / "test.jpg"
 
     model = YOLO(str(model_path))
