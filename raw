@@ -1,0 +1,96 @@
+[
+  {
+    "name": "person",
+    "color": "#e21277",
+    "type": "skeleton",
+    "sublabels": [
+      {
+        "name": "nose",
+        "type": "points",
+        "attributes": []
+      },
+      {
+        "name": "left_eye",
+        "type": "points",
+        "attributes": []
+      },
+      {
+        "name": "right_eye",
+        "type": "points",
+        "attributes": []
+      },
+      {
+        "name": "left_ear",
+        "type": "points",
+        "attributes": []
+      },
+      {
+        "name": "right_ear",
+        "type": "points",
+        "attributes": []
+      },
+      {
+        "name": "left_shoulder",
+        "type": "points",
+        "attributes": []
+      },
+      {
+        "name": "right_shoulder",
+        "type": "points",
+        "attributes": []
+      },
+      {
+        "name": "left_elbow",
+        "type": "points",
+        "attributes": []
+      },
+      {
+        "name": "right_elbow",
+        "type": "points",
+        "attributes": []
+      },
+      {
+        "name": "left_wrist",
+        "type": "points",
+        "attributes": []
+      },
+      {
+        "name": "right_wrist",
+        "type": "points",
+        "attributes": []
+      },
+      {
+        "name": "left_hip",
+        "type": "points",
+        "attributes": []
+      },
+      {
+        "name": "right_hip",
+        "type": "points",
+        "attributes": []
+      },
+      {
+        "name": "left_knee",
+        "type": "points",
+        "attributes": []
+      },
+      {
+        "name": "right_knee",
+        "type": "points",
+        "attributes": []
+      },
+      {
+        "name": "left_ankle",
+        "type": "points",
+        "attributes": []
+      },
+      {
+        "name": "right_ankle",
+        "type": "points",
+        "attributes": []
+      }
+    ],
+    "svg": "<circle r=&quot;0.75&quot; cx=&quot;44.51365280151367&quot; cy=&quot;26.769760131835938&quot; data-type=&quot;element node&quot; data-element-id=&quot;1&quot; data-node-id=&quot;1&quot; data-label-name=&quot;nose&quot;></circle>\n<circle r=&quot;0.75&quot; cx=&quot;42.005279541015625&quot; cy=&quot;24.930286407470703&quot; data-type=&quot;element node&quot; data-element-id=&quot;2&quot; data-node-id=&quot;2&quot; data-label-name=&quot;left_eye&quot;></circle>\n<circle r=&quot;0.75&quot; cx=&quot;45.01532745361328&quot; cy=&quot;23.75971221923828&quot; data-type=&quot;element node&quot; data-element-id=&quot;3&quot; data-node-id=&quot;3&quot; data-label-name=&quot;right_eye&quot;></circle>\n<circle r=&quot;0.75&quot; cx=&quot;41.33638000488281&quot; cy=&quot;26.268085479736328&quot; data-type=&quot;element node&quot; data-element-id=&quot;4&quot; data-node-id=&quot;4&quot; data-label-name=&quot;left_ear&quot;></circle>\n<circle r=&quot;0.75&quot; cx=&quot;47.356475830078125&quot; cy=&quot;24.7630615234375&quot; data-type=&quot;element node&quot; data-element-id=&quot;5&quot; data-node-id=&quot;5&quot; data-label-name=&quot;right_ear&quot;></circle>\n<circle r=&quot;0.75&quot; cx=&quot;42.005279541015625&quot; cy=&quot;30.61593246459961&quot; data-type=&quot;element node&quot; data-element-id=&quot;6&quot; data-node-id=&quot;6&quot; data-label-name=&quot;left_shoulder&quot;></circle>\n<circle r=&quot;0.75&quot; cx=&quot;52.707672119140625&quot; cy=&quot;28.44200897216797&quot; data-type=&quot;element node&quot; data-element-id=&quot;7&quot; data-node-id=&quot;7&quot; data-label-name=&quot;right_shoulder&quot;></circle>\n<circle r=&quot;0.75&quot; cx=&quot;41.67082977294922&quot; cy=&quot;40.14775085449219&quot; data-type=&quot;element node&quot; data-element-id=&quot;8&quot; data-node-id=&quot;8&quot; data-label-name=&quot;left_elbow&quot;></circle>\n<circle r=&quot;0.75&quot; cx=&quot;58.72776794433594&quot; cy=&quot;35.96712875366211&quot; data-type=&quot;element node&quot; data-element-id=&quot;9&quot; data-node-id=&quot;9&quot; data-label-name=&quot;right_elbow&quot;></circle>\n<circle r=&quot;0.75&quot; cx=&quot;35.81795883178711&quot; cy=&quot;45.16449737548828&quot; data-type=&quot;element node&quot; data-element-id=&quot;10&quot; data-node-id=&quot;10&quot; data-label-name=&quot;left_wrist&quot;></circle>\n<circle r=&quot;0.75&quot; cx=&quot;60.90169143676758&quot; cy=&quot;42.154449462890625&quot; data-type=&quot;element node&quot; data-element-id=&quot;11&quot; data-node-id=&quot;11&quot; data-label-name=&quot;right_wrist&quot;></circle>\n<circle r=&quot;0.75&quot; cx=&quot;44.51365280151367&quot; cy=&quot;47.003971099853516&quot; data-type=&quot;element node&quot; data-element-id=&quot;12&quot; data-node-id=&quot;12&quot; data-label-name=&quot;left_hip&quot;></circle>\n<circle r=&quot;0.75&quot; cx=&quot;55.21604537963867&quot; cy=&quot;45.66617202758789&quot; data-type=&quot;element node&quot; data-element-id=&quot;13&quot; data-node-id=&quot;13&quot; data-label-name=&quot;right_hip&quot;></circle>\n<circle r=&quot;0.75&quot; cx=&quot;39.99858093261719&quot; cy=&quot;55.19799041748047&quot; data-type=&quot;element node&quot; data-element-id=&quot;14&quot; data-node-id=&quot;14&quot; data-label-name=&quot;left_knee&quot;></circle>\n<circle r=&quot;0.75&quot; cx=&quot;50.533748626708984&quot; cy=&quot;55.19799041748047&quot; data-type=&quot;element node&quot; data-element-id=&quot;15&quot; data-node-id=&quot;15&quot; data-label-name=&quot;right_knee&quot;></circle>\n<circle r=&quot;0.75&quot; cx=&quot;43.17585372924805&quot; cy=&quot;68.24153137207031&quot; data-type=&quot;element node&quot; data-element-id=&quot;16&quot; data-node-id=&quot;16&quot; data-label-name=&quot;left_ankle&quot;></circle>\n<circle r=&quot;0.75&quot; cx=&quot;52.707672119140625&quot; cy=&quot;72.42215728759766&quot; data-type=&quot;element node&quot; data-element-id=&quot;17&quot; data-node-id=&quot;17&quot; data-label-name=&quot;right_ankle&quot;></circle>",
+    "attributes": []
+  }
+]

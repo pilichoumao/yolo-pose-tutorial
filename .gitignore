@@ -1,0 +1,56 @@
+# Project datasets
+COCO/
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+downloads/
+.eggs/
+*.egg
+*.egg-info/
+pip-wheel-metadata/
+
+# Python tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+
+# Virtual environments
+.env
+.venv/
+env/
+venv/
+ENV/
+
+# Editor and OS files
+.idea/
+.vscode/
+.devcontainer/
+.DS_Store
+Thumbs.db
+
+# Ultralytics local generated files
+ultralytics/__pycache__/
+ultralytics/**/__pycache__/
+ultralytics/.pytest_cache/
+ultralytics/.mypy_cache/
+ultralytics/docs/_build/
+ultralytics/site/
+ultralytics/mlruns/
+ultralytics/wandb/
+ultralytics/ultralytics.egg-info/
+ultralytics/yolo26n.pt
+ultralytics/yolov8n-pose.pt
+
+# Keep training and validation traces under ultralytics/runs/
