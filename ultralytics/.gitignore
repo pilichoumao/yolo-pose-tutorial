@@ -199,6 +199,8 @@ calibration_*.npy
 *.heic
 *.ico
 *.raw
+!test.jpg
+!example-result.jpg
 
 # Training logs
 args.yaml
