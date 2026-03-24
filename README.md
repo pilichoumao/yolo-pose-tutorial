@@ -42,9 +42,6 @@ python main.py
 - [img](/e:/yolo-pose/img)
   存放图片相关的辅助内容。
 
-- [input-video](/e:/yolo-pose/input-video)
-  用于存放待处理的视频输入文件，可作为 `video_to_cvat_pose.py` 的输入目录。
-
 - [test-dataset](/e:/yolo-pose/test-dataset)
   CVAT 导出的原始示例数据集，包含图片和 `person_keypoints_default.json`。
   该目录数据量较小，主要用于跑通流程，不代表正式训练数据规模。
@@ -55,9 +52,6 @@ python main.py
 
 - [ultralytics](/e:/yolo-pose/ultralytics)
   YOLO Pose 源码目录，同时保留了训练、验证和推理输出结果，便于查看实验痕迹。
-
-- [video-pose-cvat](/e:/yolo-pose/video-pose-cvat)
-  视频自动预标注输出目录。脚本会在该目录下按视频名创建子目录，并生成可导入 CVAT 的图片与标注结果。
 
 ### 文件
 
@@ -84,6 +78,3 @@ python main.py
 
 - [.gitignore](/e:/yolo-pose/.gitignore)
   Git 忽略规则文件。
-
-- [yolov8x-pose.pt](/e:/yolo-pose/yolov8x-pose.pt)
-  高精度 YOLO Pose 预训练权重，可供 `video_to_cvat_pose.py` 直接调用进行视频预标注。
