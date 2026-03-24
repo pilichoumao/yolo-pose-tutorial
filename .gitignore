@@ -1,5 +1,8 @@
 # Project datasets
 COCO/
+input-video/
+video-pose-cvat/
+yolov8x-pose.pt
 
 # Python cache and build artifacts
 __pycache__/
